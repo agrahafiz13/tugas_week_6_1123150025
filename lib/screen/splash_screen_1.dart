@@ -23,6 +23,11 @@ class MySplashScreen extends StatelessWidget {
                 ),
               ),
             ),
+            const SizedBox(height: 20),
+            const Text(
+              "Welcome",
+              style: TextStyle(fontSize: 40.0, fontWeight: FontWeight.bold),
+            ),
           ],
         ),
       ),
