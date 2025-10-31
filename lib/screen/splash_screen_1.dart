@@ -26,16 +26,56 @@ class MySplashScreen extends StatelessWidget {
             SizedBox(height: 20),
             Text(
               "Welcome",
-              style: TextStyle(fontSize: 40.0, fontWeight: FontWeight.bold),
+              style: TextStyle(fontSize: 50.0, fontWeight: FontWeight.bold),
             ),
-            SizedBox(height: 15),
             Text(
               "Forgot Your My?",
               style: TextStyle(
-                fontSize: 12.0,
+                fontSize: 14.0,
                 color: Colors.green,
                 fontWeight: FontWeight.bold,
               ),
+            ),
+            Text(
+              "I Got your Wifu?",
+              style: TextStyle(
+                fontSize: 14.0,
+                color: Colors.green,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            SizedBox(height: 30),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Container(
+                  width: 10,
+                  height: 10,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color(0xFF84a98c),
+                  ),
+                ),
+                SizedBox(width: 10),
+                Container(
+                  width: 10,
+                  height: 10,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Colors.grey,
+                  ),
+                ),
+                SizedBox(width: 10),
+                Container(
+                  width: 10,
+                  height: 10,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color(0xFFedede9),
+                  ),
+                ),
+                SizedBox(width: 10),
+              ],
             ),
           ],
         ),
