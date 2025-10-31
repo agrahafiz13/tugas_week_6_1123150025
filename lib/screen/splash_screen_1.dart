@@ -10,6 +10,7 @@ class MySplashScreen extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            Spacer(),
             SizedBox(height: 20),
             Container(
               height: 240,
@@ -79,7 +80,7 @@ class MySplashScreen extends StatelessWidget {
             ),
             SizedBox(height: 30),
             Container(
-              margin: EdgeInsets.only(left: 15, right: 15),
+              margin: EdgeInsets.only(left: 10, right: 10),
               child: SizedBox(
                 height: 40,
                 width: double.infinity,
@@ -94,6 +95,7 @@ class MySplashScreen extends StatelessWidget {
                 ),
               ),
             ),
+            SizedBox(height: 70),
           ],
         ),
       ),
