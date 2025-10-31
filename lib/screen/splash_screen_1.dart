@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class MySplashScreen extends StatelessWidget {
-  const MySplashScreen({super.key});
+  MySplashScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -10,11 +10,11 @@ class MySplashScreen extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const SizedBox(height: 20),
+            SizedBox(height: 20),
             Container(
               height: 240,
               width: 240,
-              decoration: const BoxDecoration(
+              decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 color: Colors.grey,
                 image: DecorationImage(
@@ -76,6 +76,23 @@ class MySplashScreen extends StatelessWidget {
                 ),
                 SizedBox(width: 10),
               ],
+            ),
+            SizedBox(height: 30),
+            Container(
+              margin: EdgeInsets.only(left: 15, right: 15),
+              child: SizedBox(
+                height: 40,
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () {
+                    // Next Pages
+                  },
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Color(0xFF4CAF50),
+                  ),
+                  child: Text("Continue", style: TextStyle(fontSize: 14)),
+                ),
+              ),
             ),
           ],
         ),
