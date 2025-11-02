@@ -15,11 +15,23 @@ class _LoginState extends State<Login> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF2CB34A), // Warna hijau dasar
+      backgroundColor: const Color(0xFF2CB34A),
       body: SafeArea(
         child: Stack(
           children: [
-            // Tombol "Sign In" di kanan atas
+            // Efek ombak di bawah
+            Align(
+              alignment: Alignment.bottomCenter,
+              child: ClipPath(
+                clipper: BottomWaveClipper(),
+                child: Container(
+                  height: 160,
+                  color: Colors.white.withOpacity(0.2),
+                ),
+              ),
+            ),
+
+            // Tombol Sign In di kanan atas
             Positioned(
               top: 16,
               right: 16,
@@ -35,28 +47,15 @@ class _LoginState extends State<Login> {
             // Konten utama
             Center(
               child: SingleChildScrollView(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 32,
-                  vertical: 16,
-                ),
+                padding: const EdgeInsets.symmetric(horizontal: 32),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     // Logo
-                    SizedBox(
-                      height: 100,
-                      child: Image.asset(
-                        'assets/images/logo.png',
-                        fit: BoxFit.contain,
-                        errorBuilder: (context, error, stackTrace) {
-                          // fallback jika gambar tidak ditemukan
-                          return const Icon(
-                            Icons.store_mall_directory_rounded,
-                            size: 80,
-                            color: Colors.white,
-                          );
-                        },
-                      ),
+                    Image.asset(
+                      'assets/images/logo.png',
+                      height: 90,
+                      fit: BoxFit.contain,
                     ),
                     const SizedBox(height: 40),
 
@@ -134,9 +133,7 @@ class _LoginState extends State<Login> {
                             borderRadius: BorderRadius.circular(25),
                           ),
                         ),
-                        onPressed: () {
-                          // aksi login di sini
-                        },
+                        onPressed: () {},
                         child: const Text(
                           'Continue',
                           style: TextStyle(color: Colors.white, fontSize: 16),
@@ -162,4 +159,40 @@ class _LoginState extends State<Login> {
       ),
     );
   }
+}
+
+// Custom Clipper untuk efek ombak
+class BottomWaveClipper extends CustomClipper<Path> {
+  @override
+  Path getClip(Size size) {
+    Path path = Path();
+    path.lineTo(0, 0);
+    path.lineTo(0, size.height - 40);
+
+    final firstControlPoint = Offset(size.width / 4, size.height);
+    final firstEndPoint = Offset(size.width / 2, size.height - 40);
+    final secondControlPoint = Offset(size.width * 3 / 4, size.height - 80);
+    final secondEndPoint = Offset(size.width, size.height - 20);
+
+    path.quadraticBezierTo(
+      firstControlPoint.dx,
+      firstControlPoint.dy,
+      firstEndPoint.dx,
+      firstEndPoint.dy,
+    );
+    path.quadraticBezierTo(
+      secondControlPoint.dx,
+      secondControlPoint.dy,
+      secondEndPoint.dx,
+      secondEndPoint.dy,
+    );
+
+    path.lineTo(size.width, size.height - 20);
+    path.lineTo(size.width, 0);
+    path.close();
+    return path;
+  }
+
+  @override
+  bool shouldReclip(CustomClipper<Path> oldClipper) => false;
 }
