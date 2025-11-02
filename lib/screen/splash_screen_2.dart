@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_splash_screen/screen/splash_screen_3.dart';
 
 class MySplashScreen2 extends StatelessWidget {
   MySplashScreen2({super.key});
@@ -19,18 +20,18 @@ class MySplashScreen2 extends StatelessWidget {
                 shape: BoxShape.circle,
                 color: Colors.grey,
                 image: DecorationImage(
-                  image: AssetImage("assets/images/welcome.png"),
+                  image: AssetImage("assets/images/welcome2.png"),
                   fit: BoxFit.cover,
                 ),
               ),
             ),
             SizedBox(height: 20),
             Text(
-              "Welcome",
+              "Welcome To Family",
               style: TextStyle(fontSize: 50.0, fontWeight: FontWeight.bold),
             ),
             Text(
-              "Forgot Your My?",
+              "You Forgot How To Type?",
               style: TextStyle(
                 fontSize: 14.0,
                 color: Colors.green,
@@ -38,7 +39,7 @@ class MySplashScreen2 extends StatelessWidget {
               ),
             ),
             Text(
-              "I Got your Wifu?",
+              "Give it a try, Start Coding!",
               style: TextStyle(
                 fontSize: 14.0,
                 color: Colors.green,
@@ -54,15 +55,6 @@ class MySplashScreen2 extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFF84a98c),
-                  ),
-                ),
-                SizedBox(width: 10),
-                Container(
-                  width: 10,
-                  height: 10,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
                     color: Colors.grey,
                   ),
                 ),
@@ -72,7 +64,16 @@ class MySplashScreen2 extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFFedede9),
+                    color: Colors.green,
+                  ),
+                ),
+                SizedBox(width: 10),
+                Container(
+                  width: 10,
+                  height: 10,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color(0xFF84a98c),
                   ),
                 ),
                 SizedBox(width: 10),
@@ -87,6 +88,12 @@ class MySplashScreen2 extends StatelessWidget {
                 child: ElevatedButton(
                   onPressed: () {
                     // Next Pages
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => MySplashScreen3(),
+                      ),
+                    );
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Color(0xFF4CAF50),
