@@ -15,6 +15,9 @@ To Do List Week 6
 5. Screen 1: Design Pages, Menambahkan Logo, Typography dan Meroute Ke Screen 2
 6. Screen 2: Design Pages, Menambahkan Logo, Typography dan Meroute Ke Screen 3
 7. Screen 3: Design Pages, Menambahkan Logo, Typography dan Meroute Ke Screen Login
+8. Screen 3: Menambahkan Navigator Push and Remove Until(Sehingga Tidak Bisa Balik Ke Splash Screen Lagi Setelah di Page Login)
+9. Login Pages: Design Pages, Menambahkan Logo, Typography
+10. Login Pages: Design Waves sebagai Penghias Di Bawah Forgot Password
 
 
 
