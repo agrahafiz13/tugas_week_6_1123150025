@@ -19,18 +19,18 @@ class MySplashScreen3 extends StatelessWidget {
                 shape: BoxShape.circle,
                 color: Colors.grey,
                 image: DecorationImage(
-                  image: AssetImage("assets/images/welcome.png"),
+                  image: AssetImage("assets/images/welcome3.png"),
                   fit: BoxFit.cover,
                 ),
               ),
             ),
             SizedBox(height: 20),
             Text(
-              "Welcome",
+              "Welcome To Family! Bruhh",
               style: TextStyle(fontSize: 50.0, fontWeight: FontWeight.bold),
             ),
             Text(
-              "Forgot Your My?",
+              "Forgot about being yourself??",
               style: TextStyle(
                 fontSize: 14.0,
                 color: Colors.green,
@@ -38,7 +38,7 @@ class MySplashScreen3 extends StatelessWidget {
               ),
             ),
             Text(
-              "I Got your Wifu?",
+              "HENSHIN DAA!!!",
               style: TextStyle(
                 fontSize: 14.0,
                 color: Colors.green,
@@ -72,7 +72,7 @@ class MySplashScreen3 extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFFedede9),
+                    color: Colors.green,
                   ),
                 ),
                 SizedBox(width: 10),
@@ -87,6 +87,11 @@ class MySplashScreen3 extends StatelessWidget {
                 child: ElevatedButton(
                   onPressed: () {
                     // Next Pages
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => Login()
+                      ),
+                    );
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Color(0xFF4CAF50),
